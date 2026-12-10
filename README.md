@@ -4,6 +4,8 @@ Electricity demand forecasting and market analysis for Victoria, Australia (2022
 
 [Explore the live dashboard](https://datavery-energy.streamlit.app)
 
+![Energy Demand Intelligence — Project Overview](energy-demand-intelligence-overview.png)
+
 I wanted to work on a forecasting problem with a real business use. I chose Victoria's electricity market to see how well historical demand could predict the next day's electricity use, and whether those predictions could help identify periods of unusually high demand.
 
 ## Data and approach

@@ -1,0 +1,50 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# IDE and operating system
+.idea/
+.vscode/
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw data
+data/raw/
+
+# Processed data
+data/processed/*
+
+# Analytical datasets for the dashboard and tests
+!data/processed/energy_weather_hourly.parquet
+!data/processed/forecast_intelligence.parquet
+!data/processed/model_features.parquet
+!data/processed/test_predictions.parquet
+!data/processed/validation_predictions.parquet
+
+# Local databases
+*.duckdb
+*.duckdb.wal
+
+# Trained models
+*.joblib
+*.pkl
+
+# Temporary and backup files
+*_backup.py
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Credentials
+.env
+.env.*
+.streamlit/secrets.toml
+# Local scratch files
+.Rhistory
+/energy-demand-intelligence.py

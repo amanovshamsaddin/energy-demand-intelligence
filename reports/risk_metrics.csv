@@ -1,0 +1,2 @@
+high_demand_threshold_mw,actual_high_demand_hours,predicted_high_demand_hours,true_positives,false_positives,false_negatives,true_negatives,precision_pct,recall_pct,f1_score,interval_coverage_pct,mean_interval_width_mw
+6607.152916666666,795,616,494,122,301,7843,80.1948051948052,62.13836477987421,0.7002126151665485,87.5228310502283,1657.7927183994857
